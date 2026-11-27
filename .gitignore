@@ -1,0 +1,4 @@
+.vscode/
+scripts/dane/
+output/
+__pycache__/
