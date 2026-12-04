@@ -94,12 +94,9 @@ def change_r_crs():
             *bounds
         )
 
-        nodata = metadata.get("nodata")
-        transformed_layer = np.full(
-            (target_height, target_width),
-            nodata if nodata is not None else 0,
-            dtype=layer.dtype
-        )
+        nodata = metadata.get("nodata", None)
+        transformed_layer = np.empty((target_height, target_width), dtype=layer.dtype)
+
         reproject(
             source=layer,
             destination=transformed_layer,
