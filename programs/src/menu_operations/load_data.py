@@ -29,7 +29,7 @@ def load_data():
                 layer = src.read(1)
                 typ = "raster"
                 #global meta
-                meta = src.meta.copy()
+                meta = src.profile
 
         except Exception:
             messagebox.showwarning(

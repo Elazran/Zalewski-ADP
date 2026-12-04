@@ -30,7 +30,9 @@ def show_raster_info():
     meta = get_r_layer()
     meta = meta[1]
     info = (
-        f"Szerokość / wysokość: {meta["width"]} / {meta["height"]}\n"
+        f"Rozmiar: {layer[0].shape}\n"
+        f"Typ danych: {layer[0].dtype}\n"
+        f"Układ współrzędnych: {meta['crs']}\n"
     )
     
     messagebox.showinfo(

@@ -37,7 +37,7 @@ def create_window():
 
     # Tytuł programu:
     canvas.create_text(
-        200,
+        190,
         80,
         text="MultiTools",
         font=("Arial", 30, "bold"),
