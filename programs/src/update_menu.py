@@ -1,5 +1,5 @@
 from src.data_service import get_v_layer, get_r_layer
-from src.menu_operations.simple_operations import simple_operations
+from src.menu_operations.simple_operations import simple_operations, simple_r_operations
 from src.menu_operations.save_data import save_data, save_r_data
 from src.menu_operations.change_crs import change_crs, change_r_crs
 from src.menu_operations.show_layer import show_layer, show_raster
@@ -15,6 +15,7 @@ def update_menu(canvas):
         for text in (
             "Wyświetl warstwę",
             "Wyświetl informacje o rastrze",
+            "Wykonaj proste operacje",
             "Zmień układ współrzędnych",
             "Zapisz warstwę"
         ):
@@ -54,6 +55,7 @@ def update_menu(canvas):
         )
         create_menu_option(canvas, 400, "Wyświetl warstwę", lambda: show_raster())
         create_menu_option(canvas, 420, "Wyświetl informacje o rastrze", lambda: show_raster_info())
+        create_menu_option(canvas, 440, "Wykonaj proste operacje", lambda: simple_r_operations())
         create_menu_option(canvas, 460, "Zmień układ współrzędnych", lambda: change_r_crs())
         create_menu_option(canvas, 480, "Zapisz warstwę", lambda: save_r_data())
     else:
