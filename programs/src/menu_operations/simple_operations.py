@@ -201,7 +201,7 @@ def simple_r_operations():
         except (OSError, ValueError, rasterio.errors.RasterioError) as error:
             messagebox.showerror(
                 "Błąd zapisu",
-                f"Nie udało się zapisać wygładzonego rastra: {error}",
+                f"Nie udało się zapisać rastra: {error}",
                 parent=window
             )
             return
